@@ -36,8 +36,9 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="1024" height="728" alt="WhatsApp Image 2026-12-02 at 10 43 12 AM" src="https://github.com/user-attachments/assets/b5c9c636-9660-41d4-ad8b-876c610cb89c" />
-
  
+
+ <img width="948" height="653" alt="Screenshot 2026-12-07 134412" src="https://github.com/user-attachments/assets/f9fe7289-25ff-46a8-92aa-550741efe0df" />
+
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
